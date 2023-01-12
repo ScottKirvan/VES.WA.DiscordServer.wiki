@@ -1,10 +1,8 @@
 ChatGPT discord invite email - just priming the pump:
 
 Washington VES has a Discord
-
+---
 Hey there Washington Section members!
-
-
 
 Are you tired of being left in the dark when it comes to the latest and greatest in visual effects? Do you long to be part of a community of VFX enthusiasts who are just as passionate as you are? Well, look no further!
 
